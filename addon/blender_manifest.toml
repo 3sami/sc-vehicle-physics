@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "sc_vehicle_physics"
+version = "1.0.0"
+name = "SC Vehicle Physics"
+tagline = "Drag YFT panels and inspect collisions and weights on live rigs"
+maintainer = "Sami Customs"
+type = "add-on"
+tags = ["Rigging"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+[build]
+paths_exclude_pattern = ["/.git/", "/.ruff_cache/", "/.gitignore", "__pycache__/", "/tests/", "/PLAN.md", "*.pyc"]
